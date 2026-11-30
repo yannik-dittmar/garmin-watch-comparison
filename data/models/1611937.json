@@ -144,9 +144,9 @@
       "partNumber": "010-02863-31",
       "name": "Dunstgrau/Steinweiss",
       "price": {
-        "amount": 199.99,
+        "amount": 279.99,
         "currency": "EUR",
-        "formatted": "199,99 €"
+        "formatted": "279,99 €"
       },
       "images": [
         {
@@ -1940,5 +1940,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-  "fetchedAt": "2026-11-29T13:23:07.396Z"
+  "fetchedAt": "2026-11-30T15:25:46.899Z"
 }
