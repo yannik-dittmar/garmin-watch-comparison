@@ -8,9 +8,9 @@
     "qualifier": null
   },
   "price": {
-    "amount": 169.99,
+    "amount": 229.99,
     "currency": "EUR",
-    "formatted": "169,99 €"
+    "formatted": "229,99 €"
   },
   "images": [
     {
@@ -76,9 +76,9 @@
       "partNumber": "010-02863-20",
       "name": "Schwarz/Schiefergrau",
       "price": {
-        "amount": 169.99,
+        "amount": 229.99,
         "currency": "EUR",
-        "formatted": "169,99 €"
+        "formatted": "229,99 €"
       },
       "images": [
         {
@@ -116,9 +116,9 @@
       "partNumber": "010-02863-21",
       "name": "Dunstgrau/Steinweiss",
       "price": {
-        "amount": 169.99,
+        "amount": 229.99,
         "currency": "EUR",
-        "formatted": "169,99 €"
+        "formatted": "229,99 €"
       },
       "images": [
         {
@@ -1826,5 +1826,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-  "fetchedAt": "2026-11-30T15:25:46.887Z"
+  "fetchedAt": "2026-12-01T22:37:02.872Z"
 }

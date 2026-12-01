@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T15:25:48.078Z",
-  "oldestFetchAt": "2026-11-30T15:25:46.338Z",
+  "generatedAt": "2026-12-01T22:37:03.949Z",
+  "oldestFetchAt": "2026-12-01T22:37:02.392Z",
   "locale": "de-DE",
   "storeCode": "DE",
   "modelCount": 94,
-  "variantCount": 196,
+  "variantCount": 197,
   "sources": [
     "www.garmin.com",
     "res.garmin.com"

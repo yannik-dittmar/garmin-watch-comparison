@@ -8,9 +8,9 @@
     "qualifier": "51 mm, Solar"
   },
   "price": {
-    "amount": 1089.99,
+    "amount": 1399.99,
     "currency": "EUR",
-    "formatted": "1.089,99 €"
+    "formatted": "1.399,99 €"
   },
   "images": [
     {
@@ -68,9 +68,9 @@
       "partNumber": "010-03407-01",
       "name": "Einschließlich Applied Ballistics Ultralight Rechner",
       "price": {
-        "amount": 1089.99,
+        "amount": 1399.99,
         "currency": "EUR",
-        "formatted": "1.089,99 €"
+        "formatted": "1.399,99 €"
       },
       "images": [
         {
@@ -3082,5 +3082,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-  "fetchedAt": "2026-11-30T15:25:47.400Z"
+  "fetchedAt": "2026-12-01T22:37:03.329Z"
 }

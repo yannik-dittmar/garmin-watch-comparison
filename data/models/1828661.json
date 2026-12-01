@@ -8,9 +8,9 @@
     "qualifier": "47 mm, AMOLED"
   },
   "price": {
-    "amount": 999.99,
+    "amount": 1299.99,
     "currency": "EUR",
-    "formatted": "999,99 €"
+    "formatted": "1.299,99 €"
   },
   "images": [
     {
@@ -68,9 +68,9 @@
       "partNumber": "010-03405-01",
       "name": "Einschließlich Applied Ballistics Ultralight Rechner",
       "price": {
-        "amount": 999.99,
+        "amount": 1299.99,
         "currency": "EUR",
-        "formatted": "999,99 €"
+        "formatted": "1.299,99 €"
       },
       "images": [
         {
@@ -3087,5 +3087,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-  "fetchedAt": "2026-11-30T15:25:47.363Z"
+  "fetchedAt": "2026-12-01T22:37:03.296Z"
 }
