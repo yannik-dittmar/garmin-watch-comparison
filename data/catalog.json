@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T05:13:09.927Z",
-    "oldestFetchAt": "2026-12-04T05:13:07.572Z",
+    "generatedAt": "2026-12-05T13:19:42.357Z",
+    "oldestFetchAt": "2026-12-05T13:19:39.928Z",
     "locale": "de-DE",
     "storeCode": "DE",
     "modelCount": 94,
@@ -320,7 +320,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/721216/",
-      "fetchedAt": "2026-12-04T05:13:07.572Z"
+      "fetchedAt": "2026-12-05T13:19:39.928Z"
     },
     {
       "id": "1604358",
@@ -657,7 +657,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-04T05:13:07.611Z"
+      "fetchedAt": "2026-12-05T13:19:39.966Z"
     },
     {
       "id": "1604377",
@@ -1030,7 +1030,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-04T05:13:07.636Z"
+      "fetchedAt": "2026-12-05T13:19:39.990Z"
     },
     {
       "id": "847697",
@@ -1402,7 +1402,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-04T05:13:07.666Z"
+      "fetchedAt": "2026-12-05T13:19:40.025Z"
     },
     {
       "id": "847706",
@@ -1778,7 +1778,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-04T05:13:07.698Z"
+      "fetchedAt": "2026-12-05T13:19:40.056Z"
     },
     {
       "id": "1937140",
@@ -2186,7 +2186,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-04T05:13:07.724Z"
+      "fetchedAt": "2026-12-05T13:19:40.080Z"
     },
     {
       "id": "1937117",
@@ -2594,7 +2594,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-04T05:13:07.770Z"
+      "fetchedAt": "2026-12-05T13:19:40.125Z"
     },
     {
       "id": "1957609",
@@ -3057,7 +3057,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1957609/",
-      "fetchedAt": "2026-12-04T05:13:07.792Z"
+      "fetchedAt": "2026-12-05T13:19:40.150Z"
     },
     {
       "id": "1388769",
@@ -3531,7 +3531,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-04T05:13:07.817Z"
+      "fetchedAt": "2026-12-05T13:19:40.176Z"
     },
     {
       "id": "1373810",
@@ -4005,7 +4005,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-04T05:13:07.854Z"
+      "fetchedAt": "2026-12-05T13:19:40.211Z"
     },
     {
       "id": "2010221",
@@ -4505,7 +4505,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-04T05:13:07.875Z"
+      "fetchedAt": "2026-12-05T13:19:40.235Z"
     },
     {
       "id": "1558977",
@@ -4925,7 +4925,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1558977/",
-      "fetchedAt": "2026-12-04T05:13:07.900Z"
+      "fetchedAt": "2026-12-05T13:19:40.257Z"
     },
     {
       "id": "852183",
@@ -5388,7 +5388,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-04T05:13:07.919Z"
+      "fetchedAt": "2026-12-05T13:19:40.277Z"
     },
     {
       "id": "852217",
@@ -5865,7 +5865,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-04T05:13:07.940Z"
+      "fetchedAt": "2026-12-05T13:19:40.305Z"
     },
     {
       "id": "852159",
@@ -6345,7 +6345,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-04T05:13:07.960Z"
+      "fetchedAt": "2026-12-05T13:19:40.325Z"
     },
     {
       "id": "851039",
@@ -6809,7 +6809,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/851039/",
-      "fetchedAt": "2026-12-04T05:13:07.977Z"
+      "fetchedAt": "2026-12-05T13:19:40.343Z"
     },
     {
       "id": "2032078",
@@ -7271,7 +7271,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2032078/",
-      "fetchedAt": "2026-12-04T05:13:07.994Z"
+      "fetchedAt": "2026-12-05T13:19:40.372Z"
     },
     {
       "id": "1228493",
@@ -7289,11 +7289,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02903-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -7751,7 +7751,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.014Z"
+      "fetchedAt": "2026-12-05T13:19:40.388Z"
     },
     {
       "id": "1228429",
@@ -7769,11 +7769,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02904-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -8231,7 +8231,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.052Z"
+      "fetchedAt": "2026-12-05T13:19:40.409Z"
     },
     {
       "id": "1389491",
@@ -8249,11 +8249,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02906-11/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -8710,7 +8710,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.068Z"
+      "fetchedAt": "2026-12-05T13:19:40.428Z"
     },
     {
       "id": "1228171",
@@ -8728,11 +8728,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02905-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -9190,7 +9190,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.086Z"
+      "fetchedAt": "2026-12-05T13:19:40.446Z"
     },
     {
       "id": "1390829",
@@ -9208,11 +9208,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02907-11/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -9669,7 +9669,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.110Z"
+      "fetchedAt": "2026-12-05T13:19:40.468Z"
     },
     {
       "id": "1701921",
@@ -9687,11 +9687,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03198-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -10174,7 +10174,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.134Z"
+      "fetchedAt": "2026-12-05T13:19:40.493Z"
     },
     {
       "id": "1703902",
@@ -10192,11 +10192,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03199-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -10679,7 +10679,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.152Z"
+      "fetchedAt": "2026-12-05T13:19:40.509Z"
     },
     {
       "id": "1723221",
@@ -10697,11 +10697,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03380-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -11182,7 +11182,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.169Z"
+      "fetchedAt": "2026-12-05T13:19:40.526Z"
     },
     {
       "id": "2021177",
@@ -11200,11 +11200,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04761-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -11655,7 +11655,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.192Z"
+      "fetchedAt": "2026-12-05T13:19:40.549Z"
     },
     {
       "id": "2021193",
@@ -11673,11 +11673,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04762-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -12128,7 +12128,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.209Z"
+      "fetchedAt": "2026-12-05T13:19:40.566Z"
     },
     {
       "id": "2021175",
@@ -12146,11 +12146,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04763-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -12601,7 +12601,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.225Z"
+      "fetchedAt": "2026-12-05T13:19:40.583Z"
     },
     {
       "id": "1962767",
@@ -12619,11 +12619,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04335-06/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -13076,7 +13076,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.241Z"
+      "fetchedAt": "2026-12-05T13:19:40.599Z"
     },
     {
       "id": "1962732",
@@ -13094,11 +13094,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04336-06​/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -13550,7 +13550,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.257Z"
+      "fetchedAt": "2026-12-05T13:19:40.615Z"
     },
     {
       "id": "1962713",
@@ -13568,11 +13568,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04337-06/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -14024,7 +14024,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.274Z"
+      "fetchedAt": "2026-12-05T13:19:40.632Z"
     },
     {
       "id": "1959805",
@@ -14042,11 +14042,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04338-06​/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -14497,7 +14497,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.290Z"
+      "fetchedAt": "2026-12-05T13:19:40.649Z"
     },
     {
       "id": "1959921",
@@ -14515,11 +14515,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04339-06/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -14970,7 +14970,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-04T05:13:08.306Z"
+      "fetchedAt": "2026-12-05T13:19:40.665Z"
     },
     {
       "id": "1652337",
@@ -14988,11 +14988,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03025-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "13280",
         "16900",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -15424,7 +15424,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-04T05:13:08.322Z"
+      "fetchedAt": "2026-12-05T13:19:40.681Z"
     },
     {
       "id": "1055469",
@@ -15821,7 +15821,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-04T05:13:08.339Z"
+      "fetchedAt": "2026-12-05T13:19:40.695Z"
     },
     {
       "id": "1611937",
@@ -16245,7 +16245,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-04T05:13:08.356Z"
+      "fetchedAt": "2026-12-05T13:19:40.711Z"
     },
     {
       "id": "1915560",
@@ -16654,7 +16654,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-04T05:13:08.364Z"
+      "fetchedAt": "2026-12-05T13:19:40.718Z"
     },
     {
       "id": "2014513",
@@ -17090,7 +17090,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-04T05:13:08.378Z"
+      "fetchedAt": "2026-12-05T13:19:40.730Z"
     },
     {
       "id": "886785",
@@ -17540,7 +17540,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-04T05:13:08.389Z"
+      "fetchedAt": "2026-12-05T13:19:40.741Z"
     },
     {
       "id": "886689",
@@ -17990,7 +17990,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-04T05:13:08.399Z"
+      "fetchedAt": "2026-12-05T13:19:40.751Z"
     },
     {
       "id": "1463821",
@@ -18008,9 +18008,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02970-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
-        "55664",
         "Swimming",
         "10002",
         "26544",
@@ -18450,7 +18450,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-04T05:13:08.410Z"
+      "fetchedAt": "2026-12-05T13:19:40.762Z"
     },
     {
       "id": "1464001",
@@ -18468,9 +18468,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02971-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
-        "55664",
         "Swimming",
         "10002",
         "26544",
@@ -18910,7 +18910,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-04T05:13:08.423Z"
+      "fetchedAt": "2026-12-05T13:19:40.775Z"
     },
     {
       "id": "1941179",
@@ -19307,7 +19307,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-04T05:13:08.433Z"
+      "fetchedAt": "2026-12-05T13:19:40.786Z"
     },
     {
       "id": "777655",
@@ -19733,7 +19733,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-04T05:13:08.444Z"
+      "fetchedAt": "2026-12-05T13:19:40.796Z"
     },
     {
       "id": "777730",
@@ -20161,7 +20161,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-04T05:13:08.456Z"
+      "fetchedAt": "2026-12-05T13:19:40.809Z"
     },
     {
       "id": "886725",
@@ -20610,7 +20610,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886725/",
-      "fetchedAt": "2026-12-04T05:13:08.467Z"
+      "fetchedAt": "2026-12-05T13:19:40.819Z"
     },
     {
       "id": "1462801",
@@ -20628,9 +20628,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02969-10/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
-        "55664",
         "Swimming",
         "10002",
         "32828",
@@ -21073,7 +21073,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1462801/",
-      "fetchedAt": "2026-12-04T05:13:08.480Z"
+      "fetchedAt": "2026-12-05T13:19:40.832Z"
     },
     {
       "id": "1316397",
@@ -21091,10 +21091,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02936-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -21517,7 +21517,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.494Z"
+      "fetchedAt": "2026-12-05T13:19:40.846Z"
     },
     {
       "id": "1315317",
@@ -21535,10 +21535,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02934-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -21957,7 +21957,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.506Z"
+      "fetchedAt": "2026-12-05T13:19:40.858Z"
     },
     {
       "id": "1705221",
@@ -21975,10 +21975,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02934-50/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -22397,7 +22397,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.517Z"
+      "fetchedAt": "2026-12-05T13:19:40.869Z"
     },
     {
       "id": "1622337",
@@ -22415,10 +22415,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-03020-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -22841,7 +22841,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.530Z"
+      "fetchedAt": "2026-12-05T13:19:40.882Z"
     },
     {
       "id": "1718241",
@@ -22859,10 +22859,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-03020-50/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -23284,7 +23284,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.542Z"
+      "fetchedAt": "2026-12-05T13:19:40.895Z"
     },
     {
       "id": "1316857",
@@ -23302,10 +23302,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02935-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -23726,7 +23726,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.553Z"
+      "fetchedAt": "2026-12-05T13:19:40.906Z"
     },
     {
       "id": "1476633",
@@ -23744,10 +23744,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02935-50/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -24166,7 +24166,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.565Z"
+      "fetchedAt": "2026-12-05T13:19:40.919Z"
     },
     {
       "id": "819761",
@@ -24188,7 +24188,6 @@
         "Multisport",
         "16684",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -24569,7 +24568,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-04T05:13:08.578Z"
+      "fetchedAt": "2026-12-05T13:19:40.932Z"
     },
     {
       "id": "1800201",
@@ -24587,11 +24586,11 @@
       },
       "image": "https://res.garmin.com/en/products/010-03398-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16684",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -25012,7 +25011,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-04T05:13:08.587Z"
+      "fetchedAt": "2026-12-05T13:19:40.941Z"
     },
     {
       "id": "1795741",
@@ -25030,11 +25029,11 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03398-02/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16684",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -25454,7 +25453,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-04T05:13:08.601Z"
+      "fetchedAt": "2026-12-05T13:19:40.953Z"
     },
     {
       "id": "819727",
@@ -25476,7 +25475,6 @@
         "Multisport",
         "16684",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -25859,7 +25857,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-04T05:13:08.614Z"
+      "fetchedAt": "2026-12-05T13:19:40.966Z"
     },
     {
       "id": "819546",
@@ -25881,7 +25879,6 @@
         "Multisport",
         "16684",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -26263,7 +26260,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-04T05:13:08.623Z"
+      "fetchedAt": "2026-12-05T13:19:40.975Z"
     },
     {
       "id": "1314137",
@@ -26281,10 +26278,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02932-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -26669,7 +26666,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.635Z"
+      "fetchedAt": "2026-12-05T13:19:40.986Z"
     },
     {
       "id": "1315817",
@@ -26687,10 +26684,10 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-02933-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "Multisport",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -27076,7 +27073,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-04T05:13:08.649Z"
+      "fetchedAt": "2026-12-05T13:19:41.003Z"
     },
     {
       "id": "950277",
@@ -27398,7 +27395,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-04T05:13:08.661Z"
+      "fetchedAt": "2026-12-05T13:19:41.017Z"
     },
     {
       "id": "1196650",
@@ -27753,7 +27750,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-04T05:13:08.666Z"
+      "fetchedAt": "2026-12-05T13:19:41.022Z"
     },
     {
       "id": "950157",
@@ -28079,7 +28076,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-04T05:13:08.671Z"
+      "fetchedAt": "2026-12-05T13:19:41.028Z"
     },
     {
       "id": "783467",
@@ -28540,7 +28537,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.678Z"
+      "fetchedAt": "2026-12-05T13:19:41.034Z"
     },
     {
       "id": "1765781",
@@ -29000,7 +28997,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.690Z"
+      "fetchedAt": "2026-12-05T13:19:41.047Z"
     },
     {
       "id": "1962389",
@@ -29018,8 +29015,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-00/v/cf-lg.jpg",
       "categories": [
-        "16900",
         "55664",
+        "13280",
+        "16900",
         "16683",
         "Golfing",
         "10002"
@@ -29474,7 +29472,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.705Z"
+      "fetchedAt": "2026-12-05T13:19:41.062Z"
     },
     {
       "id": "783448",
@@ -29935,7 +29933,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.722Z"
+      "fetchedAt": "2026-12-05T13:19:41.080Z"
     },
     {
       "id": "815448",
@@ -30395,7 +30393,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.737Z"
+      "fetchedAt": "2026-12-05T13:19:41.095Z"
     },
     {
       "id": "1323517",
@@ -30855,7 +30853,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.751Z"
+      "fetchedAt": "2026-12-05T13:19:41.110Z"
     },
     {
       "id": "1963279",
@@ -30873,8 +30871,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-10/v/cf-lg.jpg",
       "categories": [
-        "16900",
         "55664",
+        "13280",
+        "16900",
         "16683",
         "Golfing",
         "10002"
@@ -31329,7 +31328,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.763Z"
+      "fetchedAt": "2026-12-05T13:19:41.127Z"
     },
     {
       "id": "783461",
@@ -31790,7 +31789,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.780Z"
+      "fetchedAt": "2026-12-05T13:19:41.146Z"
     },
     {
       "id": "1963375",
@@ -31808,8 +31807,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-20/v/cf-lg.jpg",
       "categories": [
-        "16900",
         "55664",
+        "13280",
+        "16900",
         "16683",
         "Golfing",
         "10002"
@@ -32264,7 +32264,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.796Z"
+      "fetchedAt": "2026-12-05T13:19:41.159Z"
     },
     {
       "id": "783441",
@@ -32725,7 +32725,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.813Z"
+      "fetchedAt": "2026-12-05T13:19:41.176Z"
     },
     {
       "id": "815582",
@@ -33181,7 +33181,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.827Z"
+      "fetchedAt": "2026-12-05T13:19:41.192Z"
     },
     {
       "id": "1963306",
@@ -33199,8 +33199,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-30/v/cf-lg.jpg",
       "categories": [
-        "16900",
         "55664",
+        "13280",
+        "16900",
         "16683",
         "Golfing",
         "10002"
@@ -33655,7 +33656,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.842Z"
+      "fetchedAt": "2026-12-05T13:19:41.207Z"
     },
     {
       "id": "1963317",
@@ -33673,9 +33674,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-40/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "13280",
         "16900",
-        "55664",
         "16683",
         "Golfing",
         "10002"
@@ -34130,7 +34131,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.859Z"
+      "fetchedAt": "2026-12-05T13:19:41.225Z"
     },
     {
       "id": "783465",
@@ -34591,7 +34592,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.876Z"
+      "fetchedAt": "2026-12-05T13:19:41.243Z"
     },
     {
       "id": "815409",
@@ -35047,7 +35048,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-04T05:13:08.888Z"
+      "fetchedAt": "2026-12-05T13:19:41.257Z"
     },
     {
       "id": "1973515",
@@ -35065,8 +35066,9 @@
       },
       "image": "https://res.garmin.com/en_GB/products/010-04549-50/v/cf-lg.jpg",
       "categories": [
-        "16900",
         "55664",
+        "13280",
+        "16900",
         "16683",
         "Golfing",
         "10002"
@@ -35521,7 +35523,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-04T05:13:08.902Z"
+      "fetchedAt": "2026-12-05T13:19:41.268Z"
     },
     {
       "id": "1908596",
@@ -35989,7 +35991,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-04T05:13:08.919Z"
+      "fetchedAt": "2026-12-05T13:19:41.286Z"
     },
     {
       "id": "1908580",
@@ -36457,7 +36459,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-04T05:13:08.935Z"
+      "fetchedAt": "2026-12-05T13:19:41.303Z"
     },
     {
       "id": "1986622",
@@ -36951,7 +36953,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-04T05:13:08.950Z"
+      "fetchedAt": "2026-12-05T13:19:41.318Z"
     },
     {
       "id": "1828661",
@@ -36969,9 +36971,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03405-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -37422,7 +37424,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-04T05:13:08.966Z"
+      "fetchedAt": "2026-12-05T13:19:41.334Z"
     },
     {
       "id": "1828641",
@@ -37440,9 +37442,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03406-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -37893,7 +37895,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-04T05:13:08.982Z"
+      "fetchedAt": "2026-12-05T13:19:41.351Z"
     },
     {
       "id": "1963258",
@@ -37911,9 +37913,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-04553-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -38363,7 +38365,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-04T05:13:08.997Z"
+      "fetchedAt": "2026-12-05T13:19:41.368Z"
     },
     {
       "id": "1828741",
@@ -38381,9 +38383,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03407-01/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -38835,7 +38837,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-04T05:13:09.012Z"
+      "fetchedAt": "2026-12-05T13:19:41.384Z"
     },
     {
       "id": "1831081",
@@ -38853,9 +38855,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03407-11/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16900",
-        "55664",
         "Swimming",
         "10002",
         "12380"
@@ -39307,7 +39309,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-04T05:13:09.028Z"
+      "fetchedAt": "2026-12-05T13:19:41.400Z"
     },
     {
       "id": "1613801",
@@ -39325,9 +39327,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03013-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16684",
-        "55664",
         "Swimming",
         "571",
         "10002",
@@ -39774,7 +39776,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-04T05:13:09.044Z"
+      "fetchedAt": "2026-12-05T13:19:41.417Z"
     },
     {
       "id": "1614061",
@@ -39792,9 +39794,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-03014-00/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16684",
-        "55664",
         "Swimming",
         "571",
         "10002",
@@ -40241,7 +40243,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-04T05:13:09.055Z"
+      "fetchedAt": "2026-12-05T13:19:41.429Z"
     },
     {
       "id": "1510465",
@@ -40259,9 +40261,9 @@
       },
       "image": "https://res.garmin.com/de_DE/products/010-02980-02/v/cf-lg.jpg",
       "categories": [
+        "55664",
         "Running",
         "16684",
-        "55664",
         "Golfing",
         "Swimming",
         "571",
@@ -40678,7 +40680,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1510465/",
-      "fetchedAt": "2026-12-04T05:13:09.069Z"
+      "fetchedAt": "2026-12-05T13:19:41.443Z"
     },
     {
       "id": "1555457",
@@ -41093,7 +41095,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1555457/",
-      "fetchedAt": "2026-12-04T05:13:09.083Z"
+      "fetchedAt": "2026-12-05T13:19:41.458Z"
     },
     {
       "id": "742133",
@@ -41425,7 +41427,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-04T05:13:09.091Z"
+      "fetchedAt": "2026-12-05T13:19:41.466Z"
     },
     {
       "id": "785411",
@@ -41764,7 +41766,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-04T05:13:09.097Z"
+      "fetchedAt": "2026-12-05T13:19:41.472Z"
     }
   ]
 }
