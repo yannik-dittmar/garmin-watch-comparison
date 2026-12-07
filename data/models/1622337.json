@@ -140,66 +140,6 @@
     {
       "full": "https://res.garmin.com/de_DE/products/010-03020-02/v/sc-03-lg.jpg",
       "thumb": "https://res.garmin.com/de_DE/products/010-03020-02/v/sc-03-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/de_DE/products/010-03020-03/v/cf-lg.jpg",
-      "thumb": "https://res.garmin.com/de_DE/products/010-03020-03/v/cf-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/rf-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/rf-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-01-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-01-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-02-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-02-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-03-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-03-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-04-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-04-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-05-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-05-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-01-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-01-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-02-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-02-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-04-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-04-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-05-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-05-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-06-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-06-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-07-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-07-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-08-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-08-sm.jpg"
-    },
-    {
-      "full": "https://res.garmin.com/en/products/010-03020-03/v/lf-lg.jpg",
-      "thumb": "https://res.garmin.com/en/products/010-03020-03/v/lf-sm.jpg"
     }
   ],
   "variants": [
@@ -352,78 +292,6 @@
         {
           "full": "https://res.garmin.com/de_DE/products/010-03020-02/v/sc-03-lg.jpg",
           "thumb": "https://res.garmin.com/de_DE/products/010-03020-02/v/sc-03-sm.jpg"
-        }
-      ]
-    },
-    {
-      "sku": "010-03020-03",
-      "partNumber": "010-03020-03",
-      "name": "Schwarz mit Silikon-Wechselarmband 26 mm Bolt Blue",
-      "price": {
-        "amount": 319.99,
-        "currency": "EUR",
-        "formatted": "319,99 €"
-      },
-      "images": [
-        {
-          "full": "https://res.garmin.com/de_DE/products/010-03020-03/v/cf-lg.jpg",
-          "thumb": "https://res.garmin.com/de_DE/products/010-03020-03/v/cf-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/rf-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/rf-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-01-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-01-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-02-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-02-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-03-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-03-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-04-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-04-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/pd-05-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/pd-05-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-01-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-01-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-02-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-02-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-04-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-04-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-05-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-05-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-06-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-06-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-07-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-07-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/sc-08-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/sc-08-sm.jpg"
-        },
-        {
-          "full": "https://res.garmin.com/en/products/010-03020-03/v/lf-lg.jpg",
-          "thumb": "https://res.garmin.com/en/products/010-03020-03/v/lf-sm.jpg"
         }
       ]
     }
@@ -2660,5 +2528,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-  "fetchedAt": "2026-12-06T13:29:02.844Z"
+  "fetchedAt": "2026-12-07T15:18:23.209Z"
 }
