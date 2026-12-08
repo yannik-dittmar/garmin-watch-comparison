@@ -886,934 +886,941 @@
     },
     {
       "section": "Aktivitätsprofile",
+      "label": "Dog",
+      "value": "Dog Walking, Hiking with Dog, Running with Dog",
+      "valueKind": "text",
+      "order": 90
+    },
+    {
+      "section": "Aktivitätsprofile",
       "label": "Andere Aktivitätsprofile",
       "value": "Jumpmaster, Taktisch",
       "valueKind": "text",
-      "order": 90
+      "order": 91
     },
     {
       "section": "Sicherheits- und Trackingfunktionen",
       "label": "Unfall-Benachrichtigung während bestimmter Aktivitäten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 91
+      "order": 92
     },
     {
       "section": "Sicherheits- und Trackingfunktionen",
       "label": "Notfallhilfe",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 92
+      "order": 93
     },
     {
       "section": "Sicherheits- und Trackingfunktionen",
       "label": "Live-Eventfreigabe",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 93
+      "order": 94
     },
     {
       "section": "Taktische Funktionen",
       "label": "Dualgitter-Koordinaten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 94
+      "order": 95
     },
     {
       "section": "Taktische Funktionen",
       "label": "XERO™ -Standorte",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 95
+      "order": 96
     },
     {
       "section": "Esports Funktionen",
       "label": "Gaming Aktivität",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 96
+      "order": 97
     },
     {
       "section": "Esports Funktionen",
       "label": "Mit GameOn™ App kompatibel",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 97
+      "order": 98
     },
     {
       "section": "Marinefunktionen",
       "label": "Autopilotsteuerung",
       "value": "nein",
       "valueKind": "text",
-      "order": 98
+      "order": 99
     },
     {
       "section": "Marinefunktionen",
       "label": "Streaming von Schiffsdaten",
       "value": "nein",
       "valueKind": "text",
-      "order": 99
+      "order": 100
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Schrittzähler",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 100
+      "order": 101
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Inaktivitätsalarme",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 101
+      "order": 102
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Automatisches Ziel (lernt, wie aktiv der Benutzer ist und weist ein Tagesziel Schritte zu)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 102
+      "order": 103
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Kalorienverbrauch",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 103
+      "order": 104
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Stockwerke hochgestiegen",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 104
+      "order": 105
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Zurückgelegte Strecke",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 105
+      "order": 106
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Intensitätsminuten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 106
+      "order": 107
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "TrueUp™",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 107
+      "order": 108
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Move IQ™",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 108
+      "order": 109
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Application Garmin Connect ™ Challenges",
       "value": "Ja (optionale Connect IQ-App)",
       "valueKind": "text",
-      "order": 109
+      "order": 110
     },
     {
       "section": "Aktivitätsfunktionen",
       "label": "Automatischer Wiederholungszähler",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 110
+      "order": 111
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Anpassbare Datenseiten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 111
+      "order": 112
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Herunterladbare Trainingspläne",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 112
+      "order": 113
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Routenführung auf Strecken",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 113
+      "order": 114
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Herzfrequenz-Bereiche",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 114
+      "order": 115
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Herzfrequenzalarme",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 115
+      "order": 116
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Herzfrequenz-Kalorien",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 116
+      "order": 117
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "% HF max.",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 117
+      "order": 118
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "% RHF",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 118
+      "order": 119
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Erholungszeit",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 119
+      "order": 120
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Automatische maximale Herzfrequenz",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 120
+      "order": 121
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "HFV Status",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 121
+      "order": 122
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Herzfrequenzübertragung (überträgt Herzfrequenzdaten über ANT+™ an gekoppelte Geräte)",
       "value": "Ja (über ANT+)",
       "valueKind": "text",
-      "order": 122
+      "order": 123
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Atemfrequenz (während des Trainings)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 123
+      "order": 124
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "GPS-Geschwindigkeit und -Distanz",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 124
+      "order": 125
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Anpassbare Aktivitätsprofile",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 125
+      "order": 126
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Auto Pause®",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 126
+      "order": 127
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Intervalltraining",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 127
+      "order": 128
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Erweiterte Trainings",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 128
+      "order": 129
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Energiemodi: Anpassbare Einstellungen für Akkunutzung bei Aktivitäten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 129
+      "order": 130
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "HRM Laufpace und -distanz",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 130
+      "order": 131
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Auto Lap®",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 131
+      "order": 132
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Manuelle Runde",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 132
+      "order": 133
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Anpassbare Rundenalarme",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 133
+      "order": 134
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Hitze- und Höhenakklimatisierung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 134
+      "order": 135
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "VO2max (Laufen)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 135
+      "order": 136
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "VO2max (Trailrunning)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 136
+      "order": 137
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Trainingsbelastung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 137
+      "order": 138
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Training Effect",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 138
+      "order": 139
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Training Effect (anaerob)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 139
+      "order": 140
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Hauptnutzen (Training Effect-Bezeichnungen)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 140
+      "order": 141
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Anpassbare Alarme",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 141
+      "order": 142
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Sprachhinweise",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 142
+      "order": 143
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Endzeit",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 143
+      "order": 144
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Virtual Partner",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 144
+      "order": 145
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Virtual Racer™",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 145
+      "order": 146
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Manuelle Multisport-Aktivitäten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 146
+      "order": 147
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "DISPLAY- UND/ODER TASTENSPERRE",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 147
+      "order": 148
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Kurzbefehle",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 148
+      "order": 149
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Auto-Seitenwechsel",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 149
+      "order": 150
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Aktivitätenprotokoll auf der Uhr",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 150
+      "order": 151
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Physio TrueUp",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 151
+      "order": 152
     },
     {
       "section": "Trainings-, Planungs- und Analysefunktionen",
       "label": "Einheitlicher Trainingszustand",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 152
+      "order": 153
     },
     {
       "section": "Lauffunktionen",
       "label": "GPS-basierte Daten zu Distanz, Zeit und Pace",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 153
+      "order": 154
     },
     {
       "section": "Lauffunktionen",
       "label": "Laufeffizienz",
       "value": "Ja (mit kompatiblem Zubehör)",
       "valueKind": "text",
-      "order": 154
+      "order": 155
     },
     {
       "section": "Lauffunktionen",
       "label": "Vertikale Bewegung und vertikales Verhältnis",
       "value": "Ja (mit kompatiblem Zubehör)",
       "valueKind": "text",
-      "order": 155
+      "order": 156
     },
     {
       "section": "Lauffunktionen",
       "label": "Bodenkontaktzeit und Balance der Bodenkontaktzeit",
       "value": "Ja (mit kompatiblem Zubehör)",
       "valueKind": "text",
-      "order": 156
+      "order": 157
     },
     {
       "section": "Lauffunktionen",
       "label": "Schrittlänge (Echtzeit)",
       "value": "Ja (mit kompatiblem Zubehör)",
       "valueKind": "text",
-      "order": 157
+      "order": 158
     },
     {
       "section": "Lauffunktionen",
       "label": "Schrittfrequenz (Echtzeitanzahl der Schritte pro Minute)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 158
+      "order": 159
     },
     {
       "section": "Lauffunktionen",
       "label": "Laufleistung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 159
+      "order": 160
     },
     {
       "section": "Lauffunktionen",
       "label": "Leistungszustand",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 160
+      "order": 161
     },
     {
       "section": "Lauffunktionen",
       "label": "Laktatschwelle",
       "value": "Ja (mit kompatiblem Zubehör)",
       "valueKind": "text",
-      "order": 161
+      "order": 162
     },
     {
       "section": "Lauffunktionen",
       "label": "Lauftrainings",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 162
+      "order": 163
     },
     {
       "section": "Lauffunktionen",
       "label": "Auto-Anstieg beim Trailrunning",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 163
+      "order": 164
     },
     {
       "section": "Lauffunktionen",
       "label": "Laufzeit-Prognose",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 164
+      "order": 165
     },
     {
       "section": "Lauffunktionen",
       "label": "Kompatibel mit Laufsensor",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 165
+      "order": 166
     },
     {
       "section": "Lauffunktionen",
       "label": "Laufen-/Gehen-/Stehen-Erkennung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 166
+      "order": 167
     },
     {
       "section": "Golffunktionen",
       "label": "Entfernung zum vorderen, mittleren und hinteren Bereich des Grüns",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 167
+      "order": 168
     },
     {
       "section": "Golffunktionen",
       "label": "Entfernung zu Layups/Doglegs",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 168
+      "order": 169
     },
     {
       "section": "Golffunktionen",
       "label": "Schlagweitenmessung (berechnet die genaue Distanz für auf dem Platz gespielte Schläge)",
       "value": "Handbuch",
       "valueKind": "text",
-      "order": 169
+      "order": 170
     },
     {
       "section": "Golffunktionen",
       "label": "Digitale Scorecard",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 170
+      "order": 171
     },
     {
       "section": "Golffunktionen",
       "label": "Statistikspeicherung (Schläge, Putts pro Runde, Grüns und Fairway-Treffer )",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 171
+      "order": 172
     },
     {
       "section": "Golffunktionen",
       "label": "Garmin AutoShot™",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 172
+      "order": 173
     },
     {
       "section": "Golffunktionen",
       "label": "Automatische CourseView-Updates",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 173
+      "order": 174
     },
     {
       "section": "Golffunktionen",
       "label": "ANSICHT GRÜN MIT MÖGLICHKEIT ZUR MANUELLEN POSITIONIERUNG DER FAHNE",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 174
+      "order": 175
     },
     {
       "section": "Golffunktionen",
       "label": "Hindernisse und Golfplatzziele",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 175
+      "order": 176
     },
     {
       "section": "Golffunktionen",
       "label": "Rundentimer/Gesamtwerte",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 176
+      "order": 177
     },
     {
       "section": "Golffunktionen",
       "label": "Kompatibel mit automatischer Speicherung von Schlägern (Zubehör erforderlich)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 177
+      "order": 178
     },
     {
       "section": "Golffunktionen",
       "label": "Kompatibel mit Garmin Golf-App",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 178
+      "order": 179
     },
     {
       "section": "Golffunktionen",
       "label": "Verwendbar bei Turnieren",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 179
+      "order": 180
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Wegpunkt-Projektion",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 180
+      "order": 181
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "UltraTrac-Modus",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 181
+      "order": 182
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Höhenprofil",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 182
+      "order": 183
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Distanz zum Ziel",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 183
+      "order": 184
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Barometrische Trendanzeige",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 184
+      "order": 185
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Vertikalgeschwindigkeit",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 185
+      "order": 186
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Anstieg/Abstieg gesamt",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 186
+      "order": 187
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Zukünftiges Höhenprofil",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 187
+      "order": 188
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "GPS-Koordinaten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 188
+      "order": 189
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Peilen und los",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 189
+      "order": 190
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Flächenberechnung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 190
+      "order": 191
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Sonnen- und Mondkalender",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 191
+      "order": 192
     },
     {
       "section": "Outdoor-Freizeitfunktionen",
       "label": "Expedition GPS-Aktivität",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 192
+      "order": 193
     },
     {
       "section": "Karten und Navigation",
       "label": "Punkt-zu-Punkt-Navigation",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 193
+      "order": 194
     },
     {
       "section": "Karten und Navigation",
       "label": "Trackaufzeichnung in Echtzeit",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 194
+      "order": 195
     },
     {
       "section": "Karten und Navigation",
       "label": "Zurück zum Start",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 195
+      "order": 196
     },
     {
       "section": "Karten und Navigation",
       "label": "TracBack®",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 196
+      "order": 197
     },
     {
       "section": "Karten und Navigation",
       "label": "Referenzpunkt",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 197
+      "order": 198
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Strecken (zum Antreten gegen vorherige Aktivitäten)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 198
+      "order": 199
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Runde und maximale Rundenleistung beim Radfahren (mit Leistungsmesser)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 199
+      "order": 200
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Antreten gegen Aktivitäten",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 200
+      "order": 201
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Zeit- oder Distanz-Alarm (Wenn du einen voreingestellten Wert erreichst, ertönt ein Alarm)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 201
+      "order": 202
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Leistungsbezogene anaerobe Schwelle (FTP)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 202
+      "order": 203
     },
     {
       "section": "Radfahrfunktionen",
       "label": "MTB-Grit und -Flow",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 203
+      "order": 204
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Erweiterte Cycling Dynamics",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 204
+      "order": 205
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Kompatibel mit Vector™ und Rally™ (Leistungsmesser)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 205
+      "order": 206
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Kompatibel mit Varia™-Radar (rückwärtiges Radar)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 206
+      "order": 207
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Kompatibel mit Varia™-Fahrradlichtern",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 207
+      "order": 208
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Unterstützung für Geschwindigkeits- und Trittfrequenzsensor (mit Sensor)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 208
+      "order": 209
     },
     {
       "section": "Radfahrfunktionen",
       "label": "Mit Leistungsmessgeräten kompatibel (Anzeige von Leistungsdaten von kompatiblen ANT™ + -Leistungsmessern dritter Anbieter)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 209
+      "order": 210
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Freiwasser-Schwimmfunktionen (Distanz, Pace, Anzahl der Züge/Zugzahl, Kalorienverbrauch)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 210
+      "order": 211
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Schwimmbadfunktionen (Bahnen, Distanz, Pace, Anzahl der Züge/Zugzahl, Kalorienverbrauch)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 211
+      "order": 212
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Schwimmstilerkennung (Kraulschwimmen, Rückenschwimmen, Brustschwimmen, Schmetterlingsschwimmen)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 212
+      "order": 213
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Übungsaufzeichnung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 213
+      "order": 214
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Einfacher Erholungs-Timer (zählt von 0 aufwärts)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 214
+      "order": 215
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Erholungs-Timer mit \"Wiederholung ein\"",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 215
+      "order": 216
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Auto-Erholung (nur Schwimmbadschwimmen)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 216
+      "order": 217
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Zeit- und Distanzalarme",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 217
+      "order": 218
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Countdown-Start",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 218
+      "order": 219
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Schwimmtrainings",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 219
+      "order": 220
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Herzfrequenzmessung am Handgelenk unter Wasser",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 220
+      "order": 221
     },
     {
       "section": "Schwimmfunktionen",
       "label": "Herzfrequenz von externem Herzfrequenz-Brustgurt (Echtzeitdaten während Erholungsphasen, Statistiken für Intervalle und Einheiten während Erholungsphasen, automatisches Herunterladen von Herzfrequenzdaten nach dem Schwimmen)",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 221
+      "order": 222
     },
     {
       "section": "Tracking-Funktionen für Kinder",
       "label": "Toe-to-Toe™-Challenges-App",
       "value": "Ja (optionale Toe-to-Toe™-Challenges-App von Connect IQ)",
       "valueKind": "text",
-      "order": 222
+      "order": 223
     }
   ],
   "specs": {
@@ -2189,5 +2196,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-  "fetchedAt": "2026-12-07T15:18:23.297Z"
+  "fetchedAt": "2026-12-08T15:30:22.482Z"
 }
