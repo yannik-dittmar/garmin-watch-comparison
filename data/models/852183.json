@@ -1254,65 +1254,65 @@
     },
     {
       "section": "Marinefunktionen",
-      "label": "Vorinstallierte Bootsprofile",
-      "value": "Motorboot, Segeln, Segelrennen",
-      "valueKind": "text",
-      "order": 159
-    },
-    {
-      "section": "Marinefunktionen",
       "label": "Ankeralarm",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 160
+      "order": 159
     },
     {
       "section": "Marinefunktionen",
       "label": "Autopilotsteuerung",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 161
+      "order": 160
     },
     {
       "section": "Marinefunktionen",
       "label": "Streaming von Schiffsdaten",
       "value": "CIQ",
       "valueKind": "text",
-      "order": 162
+      "order": 161
     },
     {
       "section": "Marinefunktionen",
       "label": "Virtuelle Startlinie",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 163
+      "order": 162
     },
     {
       "section": "Marinefunktionen",
       "label": "Countdown-Timer",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 164
+      "order": 163
     },
     {
       "section": "Marinefunktionen",
       "label": "Wendeassistent",
       "value": "",
       "valueKind": "marker-yes",
-      "order": 165
+      "order": 164
     },
     {
       "section": "Marinefunktionen",
       "label": "Integriertes Barometer und Gezeitentabellen",
       "value": "Ja (Gezeiten zum Herunterladen)",
       "valueKind": "text",
-      "order": 166
+      "order": 165
     },
     {
       "section": "Marinefunktionen",
       "label": "Tragbare Trolling Motor Fernbedienung",
       "value": "",
       "valueKind": "marker-yes",
+      "order": 166
+    },
+    {
+      "section": "Marinefunktionen",
+      "label": "Vorinstallierte Bootsprofile",
+      "value": "Motorboot, Segeln, Segelrennen",
+      "valueKind": "text",
       "order": 167
     },
     {
@@ -2941,5 +2941,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-  "fetchedAt": "2026-12-08T15:30:22.039Z"
+  "fetchedAt": "2026-12-09T17:56:02.457Z"
 }
