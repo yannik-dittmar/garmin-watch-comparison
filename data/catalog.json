@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T20:50:43.457Z",
-    "oldestFetchAt": "2026-12-11T20:50:40.993Z",
+    "generatedAt": "2026-12-12T19:38:49.300Z",
+    "oldestFetchAt": "2026-12-12T19:38:46.823Z",
     "locale": "de-DE",
     "storeCode": "DE",
     "modelCount": 94,
@@ -320,7 +320,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/721216/",
-      "fetchedAt": "2026-12-11T20:50:40.993Z"
+      "fetchedAt": "2026-12-12T19:38:46.823Z"
     },
     {
       "id": "1604358",
@@ -657,7 +657,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-11T20:50:41.020Z"
+      "fetchedAt": "2026-12-12T19:38:46.861Z"
     },
     {
       "id": "1604377",
@@ -1030,7 +1030,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-11T20:50:41.048Z"
+      "fetchedAt": "2026-12-12T19:38:46.886Z"
     },
     {
       "id": "847697",
@@ -1402,7 +1402,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-11T20:50:41.081Z"
+      "fetchedAt": "2026-12-12T19:38:46.919Z"
     },
     {
       "id": "847706",
@@ -1778,7 +1778,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-11T20:50:41.108Z"
+      "fetchedAt": "2026-12-12T19:38:46.947Z"
     },
     {
       "id": "1937140",
@@ -2186,7 +2186,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-11T20:50:41.137Z"
+      "fetchedAt": "2026-12-12T19:38:46.969Z"
     },
     {
       "id": "1937117",
@@ -2594,7 +2594,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-11T20:50:41.200Z"
+      "fetchedAt": "2026-12-12T19:38:47.012Z"
     },
     {
       "id": "1957609",
@@ -3057,7 +3057,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1957609/",
-      "fetchedAt": "2026-12-11T20:50:41.244Z"
+      "fetchedAt": "2026-12-12T19:38:47.039Z"
     },
     {
       "id": "1388769",
@@ -3531,7 +3531,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-11T20:50:41.267Z"
+      "fetchedAt": "2026-12-12T19:38:47.064Z"
     },
     {
       "id": "1373810",
@@ -4005,7 +4005,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-11T20:50:41.298Z"
+      "fetchedAt": "2026-12-12T19:38:47.108Z"
     },
     {
       "id": "2010221",
@@ -4505,7 +4505,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-11T20:50:41.328Z"
+      "fetchedAt": "2026-12-12T19:38:47.130Z"
     },
     {
       "id": "1558977",
@@ -4925,7 +4925,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1558977/",
-      "fetchedAt": "2026-12-11T20:50:41.357Z"
+      "fetchedAt": "2026-12-12T19:38:47.158Z"
     },
     {
       "id": "852183",
@@ -5388,7 +5388,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-11T20:50:41.376Z"
+      "fetchedAt": "2026-12-12T19:38:47.175Z"
     },
     {
       "id": "852217",
@@ -5865,7 +5865,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-11T20:50:41.404Z"
+      "fetchedAt": "2026-12-12T19:38:47.198Z"
     },
     {
       "id": "852159",
@@ -6345,7 +6345,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-11T20:50:41.425Z"
+      "fetchedAt": "2026-12-12T19:38:47.218Z"
     },
     {
       "id": "851039",
@@ -6809,7 +6809,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/851039/",
-      "fetchedAt": "2026-12-11T20:50:41.443Z"
+      "fetchedAt": "2026-12-12T19:38:47.237Z"
     },
     {
       "id": "2032078",
@@ -7271,7 +7271,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2032078/",
-      "fetchedAt": "2026-12-11T20:50:41.457Z"
+      "fetchedAt": "2026-12-12T19:38:47.254Z"
     },
     {
       "id": "1228493",
@@ -7751,7 +7751,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.478Z"
+      "fetchedAt": "2026-12-12T19:38:47.285Z"
     },
     {
       "id": "1228429",
@@ -8231,7 +8231,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.511Z"
+      "fetchedAt": "2026-12-12T19:38:47.307Z"
     },
     {
       "id": "1389491",
@@ -8710,7 +8710,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.525Z"
+      "fetchedAt": "2026-12-12T19:38:47.326Z"
     },
     {
       "id": "1228171",
@@ -9190,7 +9190,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.540Z"
+      "fetchedAt": "2026-12-12T19:38:47.345Z"
     },
     {
       "id": "1390829",
@@ -9669,7 +9669,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.563Z"
+      "fetchedAt": "2026-12-12T19:38:47.365Z"
     },
     {
       "id": "1701921",
@@ -10174,7 +10174,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.583Z"
+      "fetchedAt": "2026-12-12T19:38:47.385Z"
     },
     {
       "id": "1703902",
@@ -10679,7 +10679,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.602Z"
+      "fetchedAt": "2026-12-12T19:38:47.403Z"
     },
     {
       "id": "1723221",
@@ -11182,7 +11182,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.620Z"
+      "fetchedAt": "2026-12-12T19:38:47.423Z"
     },
     {
       "id": "2021177",
@@ -11655,7 +11655,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.640Z"
+      "fetchedAt": "2026-12-12T19:38:47.442Z"
     },
     {
       "id": "2021193",
@@ -12128,7 +12128,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.656Z"
+      "fetchedAt": "2026-12-12T19:38:47.460Z"
     },
     {
       "id": "2021175",
@@ -12601,7 +12601,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.671Z"
+      "fetchedAt": "2026-12-12T19:38:47.478Z"
     },
     {
       "id": "1962767",
@@ -13076,7 +13076,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.685Z"
+      "fetchedAt": "2026-12-12T19:38:47.497Z"
     },
     {
       "id": "1962732",
@@ -13550,7 +13550,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.700Z"
+      "fetchedAt": "2026-12-12T19:38:47.516Z"
     },
     {
       "id": "1962713",
@@ -14024,7 +14024,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.716Z"
+      "fetchedAt": "2026-12-12T19:38:47.535Z"
     },
     {
       "id": "1959805",
@@ -14497,7 +14497,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.732Z"
+      "fetchedAt": "2026-12-12T19:38:47.553Z"
     },
     {
       "id": "1959921",
@@ -14970,7 +14970,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-11T20:50:41.748Z"
+      "fetchedAt": "2026-12-12T19:38:47.571Z"
     },
     {
       "id": "1652337",
@@ -15424,7 +15424,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-11T20:50:41.763Z"
+      "fetchedAt": "2026-12-12T19:38:47.590Z"
     },
     {
       "id": "1055469",
@@ -15821,7 +15821,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-11T20:50:41.773Z"
+      "fetchedAt": "2026-12-12T19:38:47.607Z"
     },
     {
       "id": "1611937",
@@ -16245,7 +16245,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-11T20:50:41.788Z"
+      "fetchedAt": "2026-12-12T19:38:47.624Z"
     },
     {
       "id": "1915560",
@@ -16654,7 +16654,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-11T20:50:41.795Z"
+      "fetchedAt": "2026-12-12T19:38:47.635Z"
     },
     {
       "id": "2014513",
@@ -17090,7 +17090,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-11T20:50:41.806Z"
+      "fetchedAt": "2026-12-12T19:38:47.646Z"
     },
     {
       "id": "886785",
@@ -17540,7 +17540,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-11T20:50:41.818Z"
+      "fetchedAt": "2026-12-12T19:38:47.658Z"
     },
     {
       "id": "886689",
@@ -17990,7 +17990,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-11T20:50:41.828Z"
+      "fetchedAt": "2026-12-12T19:38:47.669Z"
     },
     {
       "id": "1463821",
@@ -18450,7 +18450,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-11T20:50:41.839Z"
+      "fetchedAt": "2026-12-12T19:38:47.683Z"
     },
     {
       "id": "1464001",
@@ -18910,7 +18910,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-11T20:50:41.853Z"
+      "fetchedAt": "2026-12-12T19:38:47.697Z"
     },
     {
       "id": "1941179",
@@ -19307,7 +19307,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-11T20:50:41.862Z"
+      "fetchedAt": "2026-12-12T19:38:47.709Z"
     },
     {
       "id": "777655",
@@ -19733,7 +19733,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-11T20:50:41.872Z"
+      "fetchedAt": "2026-12-12T19:38:47.721Z"
     },
     {
       "id": "777730",
@@ -20161,7 +20161,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-11T20:50:41.885Z"
+      "fetchedAt": "2026-12-12T19:38:47.735Z"
     },
     {
       "id": "886725",
@@ -20610,7 +20610,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886725/",
-      "fetchedAt": "2026-12-11T20:50:41.895Z"
+      "fetchedAt": "2026-12-12T19:38:47.747Z"
     },
     {
       "id": "1462801",
@@ -21073,7 +21073,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1462801/",
-      "fetchedAt": "2026-12-11T20:50:41.909Z"
+      "fetchedAt": "2026-12-12T19:38:47.761Z"
     },
     {
       "id": "1316397",
@@ -21517,7 +21517,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.925Z"
+      "fetchedAt": "2026-12-12T19:38:47.777Z"
     },
     {
       "id": "1315317",
@@ -21957,7 +21957,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.941Z"
+      "fetchedAt": "2026-12-12T19:38:47.790Z"
     },
     {
       "id": "1705221",
@@ -22397,7 +22397,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.955Z"
+      "fetchedAt": "2026-12-12T19:38:47.802Z"
     },
     {
       "id": "1622337",
@@ -22840,7 +22840,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.971Z"
+      "fetchedAt": "2026-12-12T19:38:47.816Z"
     },
     {
       "id": "1718241",
@@ -23283,7 +23283,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.986Z"
+      "fetchedAt": "2026-12-12T19:38:47.830Z"
     },
     {
       "id": "1316857",
@@ -23725,7 +23725,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:41.998Z"
+      "fetchedAt": "2026-12-12T19:38:47.842Z"
     },
     {
       "id": "1476633",
@@ -24165,7 +24165,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:42.011Z"
+      "fetchedAt": "2026-12-12T19:38:47.857Z"
     },
     {
       "id": "819761",
@@ -24567,7 +24567,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-11T20:50:42.025Z"
+      "fetchedAt": "2026-12-12T19:38:47.871Z"
     },
     {
       "id": "1800201",
@@ -25010,7 +25010,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-11T20:50:42.037Z"
+      "fetchedAt": "2026-12-12T19:38:47.881Z"
     },
     {
       "id": "1795741",
@@ -25452,7 +25452,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-11T20:50:42.053Z"
+      "fetchedAt": "2026-12-12T19:38:47.895Z"
     },
     {
       "id": "819727",
@@ -25856,7 +25856,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-11T20:50:42.066Z"
+      "fetchedAt": "2026-12-12T19:38:47.908Z"
     },
     {
       "id": "819546",
@@ -26259,7 +26259,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-11T20:50:42.078Z"
+      "fetchedAt": "2026-12-12T19:38:47.918Z"
     },
     {
       "id": "1314137",
@@ -26665,7 +26665,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:42.090Z"
+      "fetchedAt": "2026-12-12T19:38:47.931Z"
     },
     {
       "id": "1315817",
@@ -27072,7 +27072,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-11T20:50:42.103Z"
+      "fetchedAt": "2026-12-12T19:38:47.946Z"
     },
     {
       "id": "950277",
@@ -27394,7 +27394,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-11T20:50:42.119Z"
+      "fetchedAt": "2026-12-12T19:38:47.961Z"
     },
     {
       "id": "1196650",
@@ -27749,7 +27749,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-11T20:50:42.125Z"
+      "fetchedAt": "2026-12-12T19:38:47.967Z"
     },
     {
       "id": "950157",
@@ -28075,7 +28075,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-11T20:50:42.132Z"
+      "fetchedAt": "2026-12-12T19:38:47.973Z"
     },
     {
       "id": "783467",
@@ -28536,7 +28536,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.141Z"
+      "fetchedAt": "2026-12-12T19:38:47.981Z"
     },
     {
       "id": "1765781",
@@ -28996,7 +28996,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.156Z"
+      "fetchedAt": "2026-12-12T19:38:47.994Z"
     },
     {
       "id": "1962389",
@@ -29471,7 +29471,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.175Z"
+      "fetchedAt": "2026-12-12T19:38:48.010Z"
     },
     {
       "id": "783448",
@@ -29932,7 +29932,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.194Z"
+      "fetchedAt": "2026-12-12T19:38:48.030Z"
     },
     {
       "id": "815448",
@@ -30392,7 +30392,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.212Z"
+      "fetchedAt": "2026-12-12T19:38:48.045Z"
     },
     {
       "id": "1323517",
@@ -30852,7 +30852,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.228Z"
+      "fetchedAt": "2026-12-12T19:38:48.061Z"
     },
     {
       "id": "1963279",
@@ -31327,7 +31327,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.241Z"
+      "fetchedAt": "2026-12-12T19:38:48.074Z"
     },
     {
       "id": "783461",
@@ -31788,7 +31788,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.261Z"
+      "fetchedAt": "2026-12-12T19:38:48.096Z"
     },
     {
       "id": "1963375",
@@ -32263,7 +32263,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.277Z"
+      "fetchedAt": "2026-12-12T19:38:48.110Z"
     },
     {
       "id": "783441",
@@ -32724,7 +32724,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.298Z"
+      "fetchedAt": "2026-12-12T19:38:48.129Z"
     },
     {
       "id": "815582",
@@ -33180,7 +33180,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.316Z"
+      "fetchedAt": "2026-12-12T19:38:48.147Z"
     },
     {
       "id": "1963306",
@@ -33655,7 +33655,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.334Z"
+      "fetchedAt": "2026-12-12T19:38:48.164Z"
     },
     {
       "id": "1963317",
@@ -34130,7 +34130,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.356Z"
+      "fetchedAt": "2026-12-12T19:38:48.185Z"
     },
     {
       "id": "783465",
@@ -34591,7 +34591,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.373Z"
+      "fetchedAt": "2026-12-12T19:38:48.207Z"
     },
     {
       "id": "815409",
@@ -35047,7 +35047,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-11T20:50:42.387Z"
+      "fetchedAt": "2026-12-12T19:38:48.225Z"
     },
     {
       "id": "1973515",
@@ -35522,7 +35522,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-11T20:50:42.402Z"
+      "fetchedAt": "2026-12-12T19:38:48.238Z"
     },
     {
       "id": "1908596",
@@ -35990,7 +35990,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-11T20:50:42.419Z"
+      "fetchedAt": "2026-12-12T19:38:48.258Z"
     },
     {
       "id": "1908580",
@@ -36458,7 +36458,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-11T20:50:42.438Z"
+      "fetchedAt": "2026-12-12T19:38:48.276Z"
     },
     {
       "id": "1986622",
@@ -36952,7 +36952,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-11T20:50:42.452Z"
+      "fetchedAt": "2026-12-12T19:38:48.294Z"
     },
     {
       "id": "1828661",
@@ -37423,7 +37423,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-11T20:50:42.466Z"
+      "fetchedAt": "2026-12-12T19:38:48.313Z"
     },
     {
       "id": "1828641",
@@ -37894,7 +37894,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-11T20:50:42.480Z"
+      "fetchedAt": "2026-12-12T19:38:48.332Z"
     },
     {
       "id": "1963258",
@@ -38364,7 +38364,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-11T20:50:42.496Z"
+      "fetchedAt": "2026-12-12T19:38:48.350Z"
     },
     {
       "id": "1828741",
@@ -38836,7 +38836,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-11T20:50:42.513Z"
+      "fetchedAt": "2026-12-12T19:38:48.368Z"
     },
     {
       "id": "1831081",
@@ -39308,7 +39308,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-11T20:50:42.528Z"
+      "fetchedAt": "2026-12-12T19:38:48.386Z"
     },
     {
       "id": "1613801",
@@ -39775,7 +39775,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-11T20:50:42.542Z"
+      "fetchedAt": "2026-12-12T19:38:48.405Z"
     },
     {
       "id": "1614061",
@@ -40242,7 +40242,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-11T20:50:42.552Z"
+      "fetchedAt": "2026-12-12T19:38:48.417Z"
     },
     {
       "id": "1510465",
@@ -40679,7 +40679,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1510465/",
-      "fetchedAt": "2026-12-11T20:50:42.566Z"
+      "fetchedAt": "2026-12-12T19:38:48.433Z"
     },
     {
       "id": "1555457",
@@ -41094,7 +41094,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1555457/",
-      "fetchedAt": "2026-12-11T20:50:42.581Z"
+      "fetchedAt": "2026-12-12T19:38:48.449Z"
     },
     {
       "id": "742133",
@@ -41426,7 +41426,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-11T20:50:42.590Z"
+      "fetchedAt": "2026-12-12T19:38:48.458Z"
     },
     {
       "id": "785411",
@@ -41765,7 +41765,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-11T20:50:42.596Z"
+      "fetchedAt": "2026-12-12T19:38:48.466Z"
     }
   ]
 }
