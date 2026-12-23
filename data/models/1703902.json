@@ -75,7 +75,11 @@
       "sku": "010-03199-40",
       "partNumber": "010-03199-40",
       "name": "Sapphire, Graphit/Titan Carbongrau DLC Titan mit QuickFit-Leder-Armband 26 mm",
-      "price": null,
+      "price": {
+        "amount": 1249.99,
+        "currency": "EUR",
+        "formatted": "1.249,99 €"
+      },
       "images": [
         {
           "full": "https://res.garmin.com/de_DE/products/010-03199-40/v/cf-lg.jpg",
@@ -3080,5 +3084,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-  "fetchedAt": "2026-12-22T11:34:52.694Z"
+  "fetchedAt": "2026-12-23T11:28:46.339Z"
 }
