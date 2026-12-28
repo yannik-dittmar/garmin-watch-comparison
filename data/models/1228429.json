@@ -8,9 +8,9 @@
     "qualifier": "47 mm, AMOLED"
   },
   "price": {
-    "amount": 649.99,
+    "amount": 799.99,
     "currency": "EUR",
-    "formatted": "649,99 €"
+    "formatted": "799,99 €"
   },
   "images": [
     {
@@ -40,9 +40,9 @@
       "partNumber": "010-02904-00",
       "name": "Schwarz/Schiefergrau mit QuickFit-Silikon-Armband 22 mm",
       "price": {
-        "amount": 649.99,
+        "amount": 799.99,
         "currency": "EUR",
-        "formatted": "649,99 €"
+        "formatted": "799,99 €"
       },
       "images": [
         {
@@ -60,9 +60,9 @@
       "partNumber": "010-02904-11",
       "name": "Sapphire, Graphit/Titanium Titan mit QuickFit-Silikon-Armband 22 mm",
       "price": {
-        "amount": 749.99,
+        "amount": 899.99,
         "currency": "EUR",
-        "formatted": "749,99 €"
+        "formatted": "899,99 €"
       },
       "images": [
         {
@@ -100,9 +100,9 @@
       "partNumber": "010-02904-40",
       "name": "Sapphire, Titan mit Schlitzen Titanium",
       "price": {
-        "amount": 899.99,
+        "amount": 1099.99,
         "currency": "EUR",
-        "formatted": "899,99 €"
+        "formatted": "1.099,99 €"
       },
       "images": [
         {
@@ -3005,5 +3005,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-  "fetchedAt": "2026-12-27T11:10:04.268Z"
+  "fetchedAt": "2026-12-28T13:04:09.249Z"
 }

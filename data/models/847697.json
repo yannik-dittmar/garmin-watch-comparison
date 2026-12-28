@@ -8,9 +8,9 @@
     "qualifier": "42 mm"
   },
   "price": {
-    "amount": 499.99,
+    "amount": 599.99,
     "currency": "EUR",
-    "formatted": "499,99 €"
+    "formatted": "599,99 €"
   },
   "images": [
     {
@@ -120,9 +120,9 @@
       "partNumber": "010-02746-10",
       "name": "Weiss/Schwarz Keramik mit Silikon-Wechselarmband 20 mm",
       "price": {
-        "amount": 499.99,
+        "amount": 599.99,
         "currency": "EUR",
-        "formatted": "499,99 €"
+        "formatted": "599,99 €"
       },
       "images": [
         {
@@ -1839,5 +1839,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-  "fetchedAt": "2026-12-27T11:10:03.854Z"
+  "fetchedAt": "2026-12-28T13:04:08.978Z"
 }

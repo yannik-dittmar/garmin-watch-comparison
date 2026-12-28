@@ -8,9 +8,9 @@
     "qualifier": null
   },
   "price": {
-    "amount": 319.99,
+    "amount": 379.99,
     "currency": "EUR",
-    "formatted": "319,99 €"
+    "formatted": "379,99 €"
   },
   "images": [
     {
@@ -116,9 +116,9 @@
       "partNumber": "010-02810-10",
       "name": "Schwarz mit Schnellwechsel-Silikon-Armband 22 mm Schwarz/Hellgrau",
       "price": {
-        "amount": 319.99,
+        "amount": 379.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "379,99 €"
       },
       "images": [
         {
@@ -160,9 +160,9 @@
       "partNumber": "010-02810-11",
       "name": "Weiss/Schwarz mit Schnellwechsel-Silikon-Armband 22 mm Weiss/Dunkelblau",
       "price": {
-        "amount": 319.99,
+        "amount": 379.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "379,99 €"
       },
       "images": [
         {
@@ -204,9 +204,9 @@
       "partNumber": "010-02810-12",
       "name": "Tuerkisblau/Schwarz mit Schnellwechsel-Silikon-Armband 22 mm",
       "price": {
-        "amount": 319.99,
+        "amount": 379.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "379,99 €"
       },
       "images": [
         {
@@ -2347,5 +2347,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-  "fetchedAt": "2026-12-27T11:10:04.637Z"
+  "fetchedAt": "2026-12-28T13:04:09.493Z"
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T11:10:06.354Z",
-    "oldestFetchAt": "2026-12-27T11:10:03.747Z",
+    "generatedAt": "2026-12-28T13:04:10.681Z",
+    "oldestFetchAt": "2026-12-28T13:04:08.915Z",
     "locale": "de-DE",
     "storeCode": "DE",
     "modelCount": 94,
@@ -320,7 +320,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/721216/",
-      "fetchedAt": "2026-12-27T11:10:03.747Z"
+      "fetchedAt": "2026-12-28T13:04:08.915Z"
     },
     {
       "id": "1604358",
@@ -657,7 +657,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-27T11:10:03.788Z"
+      "fetchedAt": "2026-12-28T13:04:08.940Z"
     },
     {
       "id": "1604377",
@@ -669,9 +669,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 349.99,
+        "amount": 399.99,
         "currency": "EUR",
-        "formatted": "349,99 €"
+        "formatted": "399,99 €"
       },
       "image": "https://res.garmin.com/en/products/010-03010-00/v/cf-lg.jpg",
       "categories": [
@@ -1030,7 +1030,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1604358/",
-      "fetchedAt": "2026-12-27T11:10:03.818Z"
+      "fetchedAt": "2026-12-28T13:04:08.958Z"
     },
     {
       "id": "847697",
@@ -1042,9 +1042,9 @@
         "qualifier": "42 mm"
       },
       "price": {
-        "amount": 499.99,
+        "amount": 599.99,
         "currency": "EUR",
-        "formatted": "499,99 €"
+        "formatted": "599,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02746-10/v/cf-lg.jpg",
       "categories": [
@@ -1401,7 +1401,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-27T11:10:03.854Z"
+      "fetchedAt": "2026-12-28T13:04:08.978Z"
     },
     {
       "id": "847706",
@@ -1413,9 +1413,9 @@
         "qualifier": "47 mm"
       },
       "price": {
-        "amount": 549.99,
+        "amount": 649.99,
         "currency": "EUR",
-        "formatted": "549,99 €"
+        "formatted": "649,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02746-12/v/cf-lg.jpg",
       "categories": [
@@ -1777,7 +1777,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/847697/",
-      "fetchedAt": "2026-12-27T11:10:03.890Z"
+      "fetchedAt": "2026-12-28T13:04:08.999Z"
     },
     {
       "id": "1937140",
@@ -2186,7 +2186,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-27T11:10:03.914Z"
+      "fetchedAt": "2026-12-28T13:04:09.015Z"
     },
     {
       "id": "1937117",
@@ -2595,7 +2595,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1937140/",
-      "fetchedAt": "2026-12-27T11:10:03.962Z"
+      "fetchedAt": "2026-12-28T13:04:09.049Z"
     },
     {
       "id": "1957609",
@@ -3058,7 +3058,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1957609/",
-      "fetchedAt": "2026-12-27T11:10:03.989Z"
+      "fetchedAt": "2026-12-28T13:04:09.065Z"
     },
     {
       "id": "1388769",
@@ -3532,7 +3532,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-27T11:10:04.020Z"
+      "fetchedAt": "2026-12-28T13:04:09.083Z"
     },
     {
       "id": "1373810",
@@ -4006,7 +4006,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-27T11:10:04.059Z"
+      "fetchedAt": "2026-12-28T13:04:09.111Z"
     },
     {
       "id": "2010221",
@@ -4506,7 +4506,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1388769/",
-      "fetchedAt": "2026-12-27T11:10:04.085Z"
+      "fetchedAt": "2026-12-28T13:04:09.126Z"
     },
     {
       "id": "1558977",
@@ -4925,7 +4925,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1558977/",
-      "fetchedAt": "2026-12-27T11:10:04.113Z"
+      "fetchedAt": "2026-12-28T13:04:09.143Z"
     },
     {
       "id": "852183",
@@ -5387,7 +5387,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-27T11:10:04.135Z"
+      "fetchedAt": "2026-12-28T13:04:09.156Z"
     },
     {
       "id": "852217",
@@ -5863,7 +5863,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-27T11:10:04.162Z"
+      "fetchedAt": "2026-12-28T13:04:09.175Z"
     },
     {
       "id": "852159",
@@ -6342,7 +6342,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/852183/",
-      "fetchedAt": "2026-12-27T11:10:04.183Z"
+      "fetchedAt": "2026-12-28T13:04:09.189Z"
     },
     {
       "id": "851039",
@@ -6354,9 +6354,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 699.99,
+        "amount": 799.99,
         "currency": "EUR",
-        "formatted": "699,99 €"
+        "formatted": "799,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-02751-01/v/cf-lg.jpg",
       "categories": [
@@ -6806,7 +6806,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/851039/",
-      "fetchedAt": "2026-12-27T11:10:04.206Z"
+      "fetchedAt": "2026-12-28T13:04:09.211Z"
     },
     {
       "id": "2032078",
@@ -7268,7 +7268,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2032078/",
-      "fetchedAt": "2026-12-27T11:10:04.225Z"
+      "fetchedAt": "2026-12-28T13:04:09.224Z"
     },
     {
       "id": "1228493",
@@ -7280,9 +7280,9 @@
         "qualifier": "43 mm, AMOLED"
       },
       "price": {
-        "amount": 649.99,
+        "amount": 799.99,
         "currency": "EUR",
-        "formatted": "649,99 €"
+        "formatted": "799,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02903-00/v/cf-lg.jpg",
       "categories": [
@@ -7747,7 +7747,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.243Z"
+      "fetchedAt": "2026-12-28T13:04:09.236Z"
     },
     {
       "id": "1228429",
@@ -7759,9 +7759,9 @@
         "qualifier": "47 mm, AMOLED"
       },
       "price": {
-        "amount": 649.99,
+        "amount": 799.99,
         "currency": "EUR",
-        "formatted": "649,99 €"
+        "formatted": "799,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02904-00/v/cf-lg.jpg",
       "categories": [
@@ -8226,7 +8226,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.268Z"
+      "fetchedAt": "2026-12-28T13:04:09.249Z"
     },
     {
       "id": "1389491",
@@ -8238,9 +8238,9 @@
         "qualifier": "47 mm, Solar, Sapphire"
       },
       "price": {
-        "amount": 729.99,
+        "amount": 899.99,
         "currency": "EUR",
-        "formatted": "729,99 €"
+        "formatted": "899,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02906-11/v/cf-lg.jpg",
       "categories": [
@@ -8704,7 +8704,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.308Z"
+      "fetchedAt": "2026-12-28T13:04:09.262Z"
     },
     {
       "id": "1228171",
@@ -8716,9 +8716,9 @@
         "qualifier": "51 mm, AMOLED"
       },
       "price": {
-        "amount": 729.99,
+        "amount": 899.99,
         "currency": "EUR",
-        "formatted": "729,99 €"
+        "formatted": "899,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02905-00/v/cf-lg.jpg",
       "categories": [
@@ -9183,7 +9183,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.324Z"
+      "fetchedAt": "2026-12-28T13:04:09.276Z"
     },
     {
       "id": "1390829",
@@ -9195,9 +9195,9 @@
         "qualifier": "51 mm, Solar, Sapphire"
       },
       "price": {
-        "amount": 829.99,
+        "amount": 999.99,
         "currency": "EUR",
-        "formatted": "829,99 €"
+        "formatted": "999,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02907-11/v/cf-lg.jpg",
       "categories": [
@@ -9661,7 +9661,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.346Z"
+      "fetchedAt": "2026-12-28T13:04:09.292Z"
     },
     {
       "id": "1701921",
@@ -9673,9 +9673,9 @@
         "qualifier": "47 mm, AMOLED"
       },
       "price": {
-        "amount": 869.99,
+        "amount": 1049.99,
         "currency": "EUR",
-        "formatted": "869,99 €"
+        "formatted": "1.049,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03198-01/v/cf-lg.jpg",
       "categories": [
@@ -10165,7 +10165,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.368Z"
+      "fetchedAt": "2026-12-28T13:04:09.308Z"
     },
     {
       "id": "1703902",
@@ -10177,9 +10177,9 @@
         "qualifier": "51 mm, AMOLED"
       },
       "price": {
-        "amount": 969.99,
+        "amount": 1149.99,
         "currency": "EUR",
-        "formatted": "969,99 €"
+        "formatted": "1.149,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03199-01/v/cf-lg.jpg",
       "categories": [
@@ -10669,7 +10669,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.386Z"
+      "fetchedAt": "2026-12-28T13:04:09.321Z"
     },
     {
       "id": "1723221",
@@ -10681,9 +10681,9 @@
         "qualifier": "51 mm, MicroLED"
       },
       "price": {
-        "amount": 1499.99,
+        "amount": 1599.99,
         "currency": "EUR",
-        "formatted": "1.499,99 €"
+        "formatted": "1.599,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03380-01/v/cf-lg.jpg",
       "categories": [
@@ -11171,7 +11171,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.403Z"
+      "fetchedAt": "2026-12-28T13:04:09.334Z"
     },
     {
       "id": "2021177",
@@ -11644,7 +11644,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.422Z"
+      "fetchedAt": "2026-12-28T13:04:09.347Z"
     },
     {
       "id": "2021193",
@@ -12117,7 +12117,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.441Z"
+      "fetchedAt": "2026-12-28T13:04:09.359Z"
     },
     {
       "id": "2021175",
@@ -12590,7 +12590,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.459Z"
+      "fetchedAt": "2026-12-28T13:04:09.372Z"
     },
     {
       "id": "1962767",
@@ -13065,7 +13065,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.477Z"
+      "fetchedAt": "2026-12-28T13:04:09.384Z"
     },
     {
       "id": "1962732",
@@ -13539,7 +13539,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.497Z"
+      "fetchedAt": "2026-12-28T13:04:09.397Z"
     },
     {
       "id": "1962713",
@@ -14013,7 +14013,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.515Z"
+      "fetchedAt": "2026-12-28T13:04:09.410Z"
     },
     {
       "id": "1959805",
@@ -14486,7 +14486,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.533Z"
+      "fetchedAt": "2026-12-28T13:04:09.422Z"
     },
     {
       "id": "1959921",
@@ -14959,7 +14959,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/2021177/",
-      "fetchedAt": "2026-12-27T11:10:04.551Z"
+      "fetchedAt": "2026-12-28T13:04:09.434Z"
     },
     {
       "id": "1652337",
@@ -15412,7 +15412,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-      "fetchedAt": "2026-12-27T11:10:04.569Z"
+      "fetchedAt": "2026-12-28T13:04:09.447Z"
     },
     {
       "id": "1055469",
@@ -15809,7 +15809,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-27T11:10:04.587Z"
+      "fetchedAt": "2026-12-28T13:04:09.458Z"
     },
     {
       "id": "1611937",
@@ -16233,7 +16233,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1055469/",
-      "fetchedAt": "2026-12-27T11:10:04.604Z"
+      "fetchedAt": "2026-12-28T13:04:09.470Z"
     },
     {
       "id": "1915560",
@@ -16642,7 +16642,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-27T11:10:04.615Z"
+      "fetchedAt": "2026-12-28T13:04:09.477Z"
     },
     {
       "id": "2014513",
@@ -17078,7 +17078,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-27T11:10:04.625Z"
+      "fetchedAt": "2026-12-28T13:04:09.484Z"
     },
     {
       "id": "886785",
@@ -17090,9 +17090,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 319.99,
+        "amount": 379.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "379,99 €"
       },
       "image": "https://res.garmin.com/en/products/010-02810-10/v/cf-lg.jpg",
       "categories": [
@@ -17528,7 +17528,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-27T11:10:04.637Z"
+      "fetchedAt": "2026-12-28T13:04:09.493Z"
     },
     {
       "id": "886689",
@@ -17540,9 +17540,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 319.99,
+        "amount": 379.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "379,99 €"
       },
       "image": "https://res.garmin.com/en/products/010-02810-13/v/cf-lg.jpg",
       "categories": [
@@ -17978,7 +17978,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886785/",
-      "fetchedAt": "2026-12-27T11:10:04.648Z"
+      "fetchedAt": "2026-12-28T13:04:09.500Z"
     },
     {
       "id": "1463821",
@@ -17990,9 +17990,9 @@
         "qualifier": "42mm"
       },
       "price": {
-        "amount": 459.99,
+        "amount": 489.99,
         "currency": "EUR",
-        "formatted": "459,99 €"
+        "formatted": "489,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02970-00/v/cf-lg.jpg",
       "categories": [
@@ -18438,7 +18438,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-27T11:10:04.661Z"
+      "fetchedAt": "2026-12-28T13:04:09.509Z"
     },
     {
       "id": "1464001",
@@ -18450,9 +18450,9 @@
         "qualifier": "47mm"
       },
       "price": {
-        "amount": 459.99,
+        "amount": 489.99,
         "currency": "EUR",
-        "formatted": "459,99 €"
+        "formatted": "489,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02971-00/v/cf-lg.jpg",
       "categories": [
@@ -18898,7 +18898,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1463821/",
-      "fetchedAt": "2026-12-27T11:10:04.676Z"
+      "fetchedAt": "2026-12-28T13:04:09.519Z"
     },
     {
       "id": "1941179",
@@ -19295,7 +19295,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1915560/",
-      "fetchedAt": "2026-12-27T11:10:04.688Z"
+      "fetchedAt": "2026-12-28T13:04:09.527Z"
     },
     {
       "id": "777655",
@@ -19721,7 +19721,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-27T11:10:04.700Z"
+      "fetchedAt": "2026-12-28T13:04:09.536Z"
     },
     {
       "id": "777730",
@@ -20149,7 +20149,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/777655/",
-      "fetchedAt": "2026-12-27T11:10:04.714Z"
+      "fetchedAt": "2026-12-28T13:04:09.545Z"
     },
     {
       "id": "886725",
@@ -20161,9 +20161,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 479.99,
+        "amount": 549.99,
         "currency": "EUR",
-        "formatted": "479,99 €"
+        "formatted": "549,99 €"
       },
       "image": "https://res.garmin.com/en/products/010-02809-10/v/cf-lg.jpg",
       "categories": [
@@ -20598,7 +20598,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/886725/",
-      "fetchedAt": "2026-12-27T11:10:04.725Z"
+      "fetchedAt": "2026-12-28T13:04:09.553Z"
     },
     {
       "id": "1462801",
@@ -20610,9 +20610,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 599.99,
+        "amount": 669.99,
         "currency": "EUR",
-        "formatted": "599,99 €"
+        "formatted": "669,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02969-10/v/cf-lg.jpg",
       "categories": [
@@ -21061,7 +21061,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1462801/",
-      "fetchedAt": "2026-12-27T11:10:04.740Z"
+      "fetchedAt": "2026-12-28T13:04:09.563Z"
     },
     {
       "id": "1316397",
@@ -21073,9 +21073,9 @@
         "qualifier": "45 mm, AMOLED"
       },
       "price": {
-        "amount": 309.99,
+        "amount": 339.99,
         "currency": "EUR",
-        "formatted": "309,99 €"
+        "formatted": "339,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-02936-00/v/cf-lg.jpg",
       "categories": [
@@ -21505,7 +21505,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.755Z"
+      "fetchedAt": "2026-12-28T13:04:09.574Z"
     },
     {
       "id": "1315317",
@@ -21945,7 +21945,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.769Z"
+      "fetchedAt": "2026-12-28T13:04:09.583Z"
     },
     {
       "id": "1705221",
@@ -21957,9 +21957,9 @@
         "qualifier": "45 mm, Solar, Tactical Edition"
       },
       "price": {
-        "amount": 379.99,
+        "amount": 409.99,
         "currency": "EUR",
-        "formatted": "379,99 €"
+        "formatted": "409,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-02934-50/v/cf-lg.jpg",
       "categories": [
@@ -22385,7 +22385,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.780Z"
+      "fetchedAt": "2026-12-28T13:04:09.591Z"
     },
     {
       "id": "1622337",
@@ -22397,9 +22397,9 @@
         "qualifier": "50 mm, AMOLED"
       },
       "price": {
-        "amount": 319.99,
+        "amount": 339.99,
         "currency": "EUR",
-        "formatted": "319,99 €"
+        "formatted": "339,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-03020-00/v/cf-lg.jpg",
       "categories": [
@@ -22828,7 +22828,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.795Z"
+      "fetchedAt": "2026-12-28T13:04:09.600Z"
     },
     {
       "id": "1718241",
@@ -22840,9 +22840,9 @@
         "qualifier": "50 mm, AMOLED, Tactical Edition"
       },
       "price": {
-        "amount": 439.99,
+        "amount": 499.99,
         "currency": "EUR",
-        "formatted": "439,99 €"
+        "formatted": "499,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-03020-50/v/cf-lg.jpg",
       "categories": [
@@ -23271,7 +23271,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.809Z"
+      "fetchedAt": "2026-12-28T13:04:09.610Z"
     },
     {
       "id": "1316857",
@@ -23283,9 +23283,9 @@
         "qualifier": "50 mm, Solar"
       },
       "price": {
-        "amount": 289.99,
+        "amount": 359.99,
         "currency": "EUR",
-        "formatted": "289,99 €"
+        "formatted": "359,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-02935-00/v/cf-lg.jpg",
       "categories": [
@@ -23713,7 +23713,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.821Z"
+      "fetchedAt": "2026-12-28T13:04:09.618Z"
     },
     {
       "id": "1476633",
@@ -23725,9 +23725,9 @@
         "qualifier": "50 mm, Solar, Tactical Edition"
       },
       "price": {
-        "amount": 399.99,
+        "amount": 449.99,
         "currency": "EUR",
-        "formatted": "399,99 €"
+        "formatted": "449,99 €"
       },
       "image": "https://res.garmin.com/en_GB/products/010-02935-50/v/cf-lg.jpg",
       "categories": [
@@ -24153,7 +24153,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.835Z"
+      "fetchedAt": "2026-12-28T13:04:09.628Z"
     },
     {
       "id": "819761",
@@ -24554,7 +24554,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-27T11:10:04.851Z"
+      "fetchedAt": "2026-12-28T13:04:09.638Z"
     },
     {
       "id": "1800201",
@@ -24996,7 +24996,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-27T11:10:04.871Z"
+      "fetchedAt": "2026-12-28T13:04:09.645Z"
     },
     {
       "id": "1795741",
@@ -25437,7 +25437,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-27T11:10:04.888Z"
+      "fetchedAt": "2026-12-28T13:04:09.654Z"
     },
     {
       "id": "819727",
@@ -25840,7 +25840,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-27T11:10:04.901Z"
+      "fetchedAt": "2026-12-28T13:04:09.664Z"
     },
     {
       "id": "819546",
@@ -26242,7 +26242,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/819761/",
-      "fetchedAt": "2026-12-27T11:10:04.911Z"
+      "fetchedAt": "2026-12-28T13:04:09.671Z"
     },
     {
       "id": "1314137",
@@ -26648,7 +26648,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.923Z"
+      "fetchedAt": "2026-12-28T13:04:09.680Z"
     },
     {
       "id": "1315817",
@@ -27055,7 +27055,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-      "fetchedAt": "2026-12-27T11:10:04.940Z"
+      "fetchedAt": "2026-12-28T13:04:09.690Z"
     },
     {
       "id": "950277",
@@ -27067,9 +27067,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 219.99,
+        "amount": 239.99,
         "currency": "EUR",
-        "formatted": "219,99 €"
+        "formatted": "239,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02839-01/v/cf-lg.jpg",
       "categories": [
@@ -27377,7 +27377,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-27T11:10:04.955Z"
+      "fetchedAt": "2026-12-28T13:04:09.701Z"
     },
     {
       "id": "1196650",
@@ -27389,9 +27389,9 @@
         "qualifier": "Active"
       },
       "price": {
-        "amount": 269.99,
+        "amount": 319.99,
         "currency": "EUR",
-        "formatted": "269,99 €"
+        "formatted": "319,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02891-00/v/cf-lg.jpg",
       "categories": [
@@ -27732,7 +27732,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-27T11:10:04.962Z"
+      "fetchedAt": "2026-12-28T13:04:09.705Z"
     },
     {
       "id": "950157",
@@ -27744,9 +27744,9 @@
         "qualifier": "Classic"
       },
       "price": {
-        "amount": 219.99,
+        "amount": 249.99,
         "currency": "EUR",
-        "formatted": "219,99 €"
+        "formatted": "249,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02839-02/v/cf-lg.jpg",
       "categories": [
@@ -28058,7 +28058,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-      "fetchedAt": "2026-12-27T11:10:04.973Z"
+      "fetchedAt": "2026-12-28T13:04:09.711Z"
     },
     {
       "id": "783467",
@@ -28519,7 +28519,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:04.978Z"
+      "fetchedAt": "2026-12-28T13:04:09.714Z"
     },
     {
       "id": "1765781",
@@ -28979,7 +28979,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:04.998Z"
+      "fetchedAt": "2026-12-28T13:04:09.725Z"
     },
     {
       "id": "1962389",
@@ -29454,7 +29454,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.013Z"
+      "fetchedAt": "2026-12-28T13:04:09.734Z"
     },
     {
       "id": "783448",
@@ -29915,7 +29915,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.035Z"
+      "fetchedAt": "2026-12-28T13:04:09.749Z"
     },
     {
       "id": "815448",
@@ -30375,7 +30375,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.049Z"
+      "fetchedAt": "2026-12-28T13:04:09.758Z"
     },
     {
       "id": "1323517",
@@ -30835,7 +30835,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.065Z"
+      "fetchedAt": "2026-12-28T13:04:09.769Z"
     },
     {
       "id": "1963279",
@@ -31310,7 +31310,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.081Z"
+      "fetchedAt": "2026-12-28T13:04:09.781Z"
     },
     {
       "id": "783461",
@@ -31771,7 +31771,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.100Z"
+      "fetchedAt": "2026-12-28T13:04:09.794Z"
     },
     {
       "id": "1963375",
@@ -32246,7 +32246,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.118Z"
+      "fetchedAt": "2026-12-28T13:04:09.805Z"
     },
     {
       "id": "783441",
@@ -32707,7 +32707,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.137Z"
+      "fetchedAt": "2026-12-28T13:04:09.818Z"
     },
     {
       "id": "815582",
@@ -33163,7 +33163,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.149Z"
+      "fetchedAt": "2026-12-28T13:04:09.827Z"
     },
     {
       "id": "1963306",
@@ -33638,7 +33638,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.166Z"
+      "fetchedAt": "2026-12-28T13:04:09.839Z"
     },
     {
       "id": "1963317",
@@ -34113,7 +34113,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.185Z"
+      "fetchedAt": "2026-12-28T13:04:09.853Z"
     },
     {
       "id": "783465",
@@ -34574,7 +34574,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.203Z"
+      "fetchedAt": "2026-12-28T13:04:09.866Z"
     },
     {
       "id": "815409",
@@ -35030,7 +35030,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/783467/",
-      "fetchedAt": "2026-12-27T11:10:05.218Z"
+      "fetchedAt": "2026-12-28T13:04:09.877Z"
     },
     {
       "id": "1973515",
@@ -35505,7 +35505,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1962389/",
-      "fetchedAt": "2026-12-27T11:10:05.233Z"
+      "fetchedAt": "2026-12-28T13:04:09.888Z"
     },
     {
       "id": "1908596",
@@ -35517,9 +35517,9 @@
         "qualifier": "47 mm, AMOLED"
       },
       "price": {
-        "amount": 799.99,
+        "amount": 899.99,
         "currency": "EUR",
-        "formatted": "799,99 €"
+        "formatted": "899,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02904-51/v/cf-lg.jpg",
       "categories": [
@@ -35972,7 +35972,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-27T11:10:05.252Z"
+      "fetchedAt": "2026-12-28T13:04:09.902Z"
     },
     {
       "id": "1908580",
@@ -35984,9 +35984,9 @@
         "qualifier": "51 mm, AMOLED"
       },
       "price": {
-        "amount": 899.99,
+        "amount": 999.99,
         "currency": "EUR",
-        "formatted": "899,99 €"
+        "formatted": "999,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02905-91/v/cf-lg.jpg",
       "categories": [
@@ -36439,7 +36439,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-27T11:10:05.270Z"
+      "fetchedAt": "2026-12-28T13:04:09.914Z"
     },
     {
       "id": "1986622",
@@ -36451,9 +36451,9 @@
         "qualifier": "47 mm, AMOLED"
       },
       "price": {
-        "amount": 899.99,
+        "amount": 1049,
         "currency": "EUR",
-        "formatted": "899,99 €"
+        "formatted": "1.049,00 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03198-51/v/cf-lg.jpg",
       "categories": [
@@ -36932,7 +36932,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-      "fetchedAt": "2026-12-27T11:10:05.286Z"
+      "fetchedAt": "2026-12-28T13:04:09.926Z"
     },
     {
       "id": "1828661",
@@ -37402,7 +37402,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-27T11:10:05.305Z"
+      "fetchedAt": "2026-12-28T13:04:09.939Z"
     },
     {
       "id": "1828641",
@@ -37872,7 +37872,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-27T11:10:05.322Z"
+      "fetchedAt": "2026-12-28T13:04:09.951Z"
     },
     {
       "id": "1963258",
@@ -38341,7 +38341,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-27T11:10:05.339Z"
+      "fetchedAt": "2026-12-28T13:04:09.963Z"
     },
     {
       "id": "1828741",
@@ -38812,7 +38812,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-27T11:10:05.358Z"
+      "fetchedAt": "2026-12-28T13:04:09.975Z"
     },
     {
       "id": "1831081",
@@ -39283,7 +39283,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1828661/",
-      "fetchedAt": "2026-12-27T11:10:05.375Z"
+      "fetchedAt": "2026-12-28T13:04:09.988Z"
     },
     {
       "id": "1613801",
@@ -39295,9 +39295,9 @@
         "qualifier": "41 mm"
       },
       "price": {
-        "amount": 399.99,
+        "amount": 499.99,
         "currency": "EUR",
-        "formatted": "399,99 €"
+        "formatted": "499,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03013-00/v/cf-lg.jpg",
       "categories": [
@@ -39750,7 +39750,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-27T11:10:05.393Z"
+      "fetchedAt": "2026-12-28T13:04:10.000Z"
     },
     {
       "id": "1614061",
@@ -39762,9 +39762,9 @@
         "qualifier": "45 mm"
       },
       "price": {
-        "amount": 399.99,
+        "amount": 499.99,
         "currency": "EUR",
-        "formatted": "399,99 €"
+        "formatted": "499,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-03014-00/v/cf-lg.jpg",
       "categories": [
@@ -40217,7 +40217,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1613801/",
-      "fetchedAt": "2026-12-27T11:10:05.405Z"
+      "fetchedAt": "2026-12-28T13:04:10.009Z"
     },
     {
       "id": "1510465",
@@ -40229,9 +40229,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 569.99,
+        "amount": 699.99,
         "currency": "EUR",
-        "formatted": "569,99 €"
+        "formatted": "699,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02980-02/v/cf-lg.jpg",
       "categories": [
@@ -40654,7 +40654,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1510465/",
-      "fetchedAt": "2026-12-27T11:10:05.420Z"
+      "fetchedAt": "2026-12-28T13:04:10.019Z"
     },
     {
       "id": "1555457",
@@ -40666,9 +40666,9 @@
         "qualifier": null
       },
       "price": {
-        "amount": 249.99,
+        "amount": 279.99,
         "currency": "EUR",
-        "formatted": "249,99 €"
+        "formatted": "279,99 €"
       },
       "image": "https://res.garmin.com/de_DE/products/010-02985-00/v/cf-lg.jpg",
       "categories": [
@@ -41069,7 +41069,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/1555457/",
-      "fetchedAt": "2026-12-27T11:10:05.436Z"
+      "fetchedAt": "2026-12-28T13:04:10.030Z"
     },
     {
       "id": "742133",
@@ -41401,7 +41401,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-27T11:10:05.445Z"
+      "fetchedAt": "2026-12-28T13:04:10.037Z"
     },
     {
       "id": "785411",
@@ -41740,7 +41740,7 @@
         }
       },
       "sourceUrl": "https://www.garmin.com/de-DE/p/742133/",
-      "fetchedAt": "2026-12-27T11:10:05.452Z"
+      "fetchedAt": "2026-12-28T13:04:10.041Z"
     }
   ]
 }

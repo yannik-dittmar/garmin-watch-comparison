@@ -8,9 +8,9 @@
     "qualifier": "Active"
   },
   "price": {
-    "amount": 269.99,
+    "amount": 319.99,
     "currency": "EUR",
-    "formatted": "269,99 €"
+    "formatted": "319,99 €"
   },
   "images": [
     {
@@ -36,9 +36,9 @@
       "partNumber": "010-02891-00",
       "name": "Lunargold mit Schnellwechsel-Silikon-Armband",
       "price": {
-        "amount": 269.99,
+        "amount": 319.99,
         "currency": "EUR",
-        "formatted": "269,99 €"
+        "formatted": "319,99 €"
       },
       "images": [
         {
@@ -56,9 +56,9 @@
       "partNumber": "010-02891-01",
       "name": "Silber mit Schnellwechsel-Silikon-Armband",
       "price": {
-        "amount": 269.99,
+        "amount": 319.99,
         "currency": "EUR",
-        "formatted": "269,99 €"
+        "formatted": "319,99 €"
       },
       "images": [
         {
@@ -76,9 +76,9 @@
       "partNumber": "010-02891-02",
       "name": "Jaspisgrün mit Schnellwechsel-Silikon-Armband",
       "price": {
-        "amount": 269.99,
+        "amount": 319.99,
         "currency": "EUR",
-        "formatted": "269,99 €"
+        "formatted": "319,99 €"
       },
       "images": [
         {
@@ -1265,5 +1265,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/950277/",
-  "fetchedAt": "2026-12-27T11:10:04.962Z"
+  "fetchedAt": "2026-12-28T13:04:09.705Z"
 }

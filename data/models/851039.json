@@ -8,9 +8,9 @@
     "qualifier": null
   },
   "price": {
-    "amount": 699.99,
+    "amount": 799.99,
     "currency": "EUR",
-    "formatted": "699,99 €"
+    "formatted": "799,99 €"
   },
   "images": [
     {
@@ -28,9 +28,9 @@
       "partNumber": "010-02751-01",
       "name": "Schwarz/Carbongrau DLC-Titan mit schwarzem UltraFit-Nylon-Armband",
       "price": {
-        "amount": 699.99,
+        "amount": 799.99,
         "currency": "EUR",
-        "formatted": "699,99 €"
+        "formatted": "799,99 €"
       },
       "images": [
         {
@@ -2687,5 +2687,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/851039/",
-  "fetchedAt": "2026-12-27T11:10:04.206Z"
+  "fetchedAt": "2026-12-28T13:04:09.211Z"
 }

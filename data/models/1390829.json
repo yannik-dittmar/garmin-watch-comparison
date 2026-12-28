@@ -8,9 +8,9 @@
     "qualifier": "51 mm, Solar, Sapphire"
   },
   "price": {
-    "amount": 829.99,
+    "amount": 999.99,
     "currency": "EUR",
-    "formatted": "829,99 €"
+    "formatted": "999,99 €"
   },
   "images": [
     {
@@ -116,9 +116,9 @@
       "partNumber": "010-02907-11",
       "name": "Sapphire, Graphit/Titan Carbongrau DLC mit QuickFit-Silikon-Armband 26 mm",
       "price": {
-        "amount": 829.99,
+        "amount": 999.99,
         "currency": "EUR",
-        "formatted": "829,99 €"
+        "formatted": "999,99 €"
       },
       "images": [
         {
@@ -176,9 +176,9 @@
       "partNumber": "010-02907-21",
       "name": "Sapphire, Graphit/Titanium Titan mit QuickFit-Silikon-Armband 26 mm",
       "price": {
-        "amount": 829.99,
+        "amount": 999.99,
         "currency": "EUR",
-        "formatted": "829,99 €"
+        "formatted": "999,99 €"
       },
       "images": [
         {
@@ -3111,5 +3111,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1228493/",
-  "fetchedAt": "2026-12-27T11:10:04.346Z"
+  "fetchedAt": "2026-12-28T13:04:09.292Z"
 }

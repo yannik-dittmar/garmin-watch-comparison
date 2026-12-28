@@ -8,9 +8,9 @@
     "qualifier": "47 mm, AMOLED"
   },
   "price": {
-    "amount": 799.99,
+    "amount": 899.99,
     "currency": "EUR",
-    "formatted": "799,99 €"
+    "formatted": "899,99 €"
   },
   "images": [
     {
@@ -72,9 +72,9 @@
       "partNumber": "010-02904-51",
       "name": "GPS-Marine-Smartwatch",
       "price": {
-        "amount": 799.99,
+        "amount": 899.99,
         "currency": "EUR",
-        "formatted": "799,99 €"
+        "formatted": "899,99 €"
       },
       "images": [
         {
@@ -3045,5 +3045,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1908596/",
-  "fetchedAt": "2026-12-27T11:10:05.252Z"
+  "fetchedAt": "2026-12-28T13:04:09.902Z"
 }

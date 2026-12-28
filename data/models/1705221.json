@@ -8,9 +8,9 @@
     "qualifier": "45 mm, Solar, Tactical Edition"
   },
   "price": {
-    "amount": 379.99,
+    "amount": 409.99,
     "currency": "EUR",
-    "formatted": "379,99 €"
+    "formatted": "409,99 €"
   },
   "images": [
     {
@@ -72,9 +72,9 @@
       "partNumber": "010-02934-50",
       "name": "Schwarz mit Silikon-Wechselarmband 22 mm Schwarz",
       "price": {
-        "amount": 379.99,
+        "amount": 409.99,
         "currency": "EUR",
-        "formatted": "379,99 €"
+        "formatted": "409,99 €"
       },
       "images": [
         {
@@ -2362,5 +2362,5 @@
     }
   },
   "sourceUrl": "https://www.garmin.com/de-DE/p/1316397/",
-  "fetchedAt": "2026-12-27T11:10:04.780Z"
+  "fetchedAt": "2026-12-28T13:04:09.591Z"
 }
